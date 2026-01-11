@@ -11,13 +11,15 @@ Now theres a Entirely Reworked Week Editor which has all the things you need the
    "difficulties": ""
    "unlocked": true,
    "freeplayUnlocked": true,
-   "playableCharacter": "bf"
+   "playableCharacter": "bf",
    "songs": [
       {
          "id": "song-1",
          "name": "Song 1",
+         "icon": "bf",
          "unlocked": true,
-         "hidden": false
+         "hidden": false,
+         "freeplayOnly": false
       }
    ]
 }
