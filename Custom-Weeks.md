@@ -8,7 +8,8 @@ Now theres a Entirely Reworked Week Editor which has all the things you need the
 {
    "filename": "your-week-here",
    "title": "Your Week Title Here",
-   "difficulties": ""
+   "difficulties": "",
+   "storySongs": "song-1",
    "unlocked": true,
    "freeplayUnlocked": true,
    "playableCharacter": "bf",
