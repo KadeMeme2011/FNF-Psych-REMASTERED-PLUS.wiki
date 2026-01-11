@@ -11,6 +11,7 @@ Now theres a Entirely Reworked Week Editor which has all the things you need the
    "difficulties": ""
    "unlocked": true,
    "freeplayUnlocked": true,
+   "playableCharacter": "bf"
    "songs": [
       {
          "id": "song-1",
